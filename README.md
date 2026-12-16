@@ -1,1 +1,3 @@
-# ayon-batch-ingest-docs
+# AYON Batch Ingest Docs
+
+This repository hosts the GitHub Pages site for the automatically generated API documentation of the AYON Batch Ingest Addon.
